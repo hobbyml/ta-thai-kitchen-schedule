@@ -1,0 +1,12 @@
+{
+ "_note": "RESERVAのメニュー(search_evt_no)とホームページのレッスン番号の対応。RESERVAに新しいメニューを足したらここに1行追加する。",
+ "55eJwzNTMxNjMFAARcAT4": {"lesson": "337277", "name": "ママートムヤム鍋"},
+ "58eJwzNTMxNjMDAARdAT8": {"lesson": "287930", "name": "プーパッポンカリー"},
+ "67eJwzNTMxNjMHAAReAUA": {"lesson": "308228", "name": "アフタヌーンティー"},
+ "6deJwzNTMxNrMAAARfAUE": {"lesson": "292843", "name": "カオマンガイ"},
+ "76eJwzNTMxNrMEAARgAUI": {"lesson": "296003", "name": "カオソイ"},
+ "98eJwzNTMxNjcAAARZATo": {"lesson": "287934", "name": "シーフードスペシャル2"},
+ "a7eJwzNTMxNjcEAARaATs": {"lesson": "321451", "name": "サイウア特訓"},
+ "aaeJwzNTMxNjcCAARbATw": {"lesson": "326463", "name": "お粥 第二弾"},
+ "68eJwzNTMxNjcGAARcAT0": {"lesson": "336291", "name": "真鯛のお粥"}
+}
