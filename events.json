@@ -1,168 +1,195 @@
 {
- "updated": "2026-12-20T19:30:00+09:00",
+ "updated": "2026-12-22T21:25:00+09:00",
  "source": "RESERVA",
  "events": [
   {
    "lesson": "287930",
    "date": "2027-01-06",
    "start": "10:00",
-   "end": "13:30"
+   "end": "13:30",
+   "url": "https://reserva.be/tathaikitchen/reserve?mode=event&evt_no=58eJwzNTMxNjMDAARdAT8&evt_sub_no=4ceJwzAgAAMwAz&evt_date=2027-01-06&num=1"
   },
   {
    "lesson": "287930",
    "date": "2027-01-07",
    "start": "10:00",
-   "end": "13:30"
+   "end": "13:30",
+   "url": "https://reserva.be/tathaikitchen/reserve?mode=event&evt_no=58eJwzNTMxNjMDAARdAT8&evt_sub_no=ceeJwzBgAANAA0&evt_date=2027-01-07&num=1"
   },
   {
    "lesson": "287930",
    "date": "2027-01-08",
    "start": "10:00",
-   "end": "13:30"
+   "end": "13:30",
+   "url": "https://reserva.be/tathaikitchen/reserve?mode=event&evt_no=58eJwzNTMxNjMDAARdAT8&evt_sub_no=c8eJwzAQAANQA1&evt_date=2027-01-08&num=1"
   },
   {
    "lesson": "337277",
    "date": "2027-01-09",
    "start": "10:00",
-   "end": "13:30"
+   "end": "13:30",
+   "url": "https://reserva.be/tathaikitchen/reserve?mode=event&evt_no=55eJwzNTMxNjMFAARcAT4&evt_sub_no=e0eJwzBQAANgA2&evt_date=2027-01-09&num=1"
   },
   {
    "lesson": "336291",
    "date": "2027-01-12",
    "start": "10:00",
-   "end": "13:30"
+   "end": "13:30",
+   "url": "https://reserva.be/tathaikitchen/reserve?mode=event&evt_no=68eJwzNTMxNjcGAARcAT0&evt_sub_no=16eJwzBAAAMgAy&evt_date=2027-01-12&num=1"
   },
   {
    "lesson": "337277",
    "date": "2027-01-14",
    "start": "10:00",
-   "end": "13:30"
+   "end": "13:30",
+   "url": "https://reserva.be/tathaikitchen/reserve?mode=event&evt_no=55eJwzNTMxNjMFAARcAT4&evt_sub_no=16eJwzBAAAMgAy&evt_date=2027-01-14&num=1"
   },
   {
    "lesson": "337277",
    "date": "2027-01-16",
    "start": "10:00",
-   "end": "13:30"
+   "end": "13:30",
+   "url": "https://reserva.be/tathaikitchen/reserve?mode=event&evt_no=55eJwzNTMxNjMFAARcAT4&evt_sub_no=ceeJwzBgAANAA0&evt_date=2027-01-16&num=1"
   },
   {
    "lesson": "292843",
    "date": "2027-01-18",
    "start": "10:00",
-   "end": "13:30"
+   "end": "13:30",
+   "url": "https://reserva.be/tathaikitchen/reserve?mode=event&evt_no=6deJwzNTMxNrMAAARfAUE&evt_sub_no=16eJwzBAAAMgAy&evt_date=2027-01-18&num=1"
   },
   {
    "lesson": "292843",
    "date": "2027-01-19",
    "start": "10:00",
-   "end": "13:30"
+   "end": "13:30",
+   "url": "https://reserva.be/tathaikitchen/reserve?mode=event&evt_no=6deJwzNTMxNrMAAARfAUE&evt_sub_no=4ceJwzAgAAMwAz&evt_date=2027-01-19&num=1"
   },
   {
    "lesson": "337277",
    "date": "2027-01-20",
    "start": "10:00",
-   "end": "13:30"
+   "end": "13:30",
+   "url": "https://reserva.be/tathaikitchen/reserve?mode=event&evt_no=55eJwzNTMxNjMFAARcAT4&evt_sub_no=c8eJwzAQAANQA1&evt_date=2027-01-20&num=1"
   },
   {
    "lesson": "326463",
    "date": "2027-01-22",
    "start": "10:00",
-   "end": "13:30"
+   "end": "13:30",
+   "url": "https://reserva.be/tathaikitchen/reserve?mode=event&evt_no=aaeJwzNTMxNjcCAARbATw&evt_sub_no=16eJwzBAAAMgAy&evt_date=2027-01-22&num=1"
   },
   {
    "lesson": "337277",
    "date": "2027-01-27",
    "start": "10:00",
-   "end": "13:30"
+   "end": "13:30",
+   "url": "https://reserva.be/tathaikitchen/reserve?mode=event&evt_no=55eJwzNTMxNjMFAARcAT4&evt_sub_no=4ceJwzAgAAMwAz&evt_date=2027-01-27&num=1"
   },
   {
    "lesson": "308228",
    "date": "2027-02-01",
    "start": "10:00",
-   "end": "13:30"
+   "end": "13:30",
+   "url": "https://reserva.be/tathaikitchen/reserve?mode=event&evt_no=67eJwzNTMxNjMHAAReAUA&evt_sub_no=ceeJwzBgAANAA0&evt_date=2027-02-01&num=1"
   },
   {
    "lesson": "337277",
    "date": "2027-02-02",
    "start": "10:00",
-   "end": "13:30"
+   "end": "13:30",
+   "url": "https://reserva.be/tathaikitchen/reserve?mode=event&evt_no=55eJwzNTMxNjMFAARcAT4&evt_sub_no=16eJwzAwAANwA3&evt_date=2027-02-02&num=1"
   },
   {
    "lesson": "296003",
    "date": "2027-02-03",
    "start": "10:00",
-   "end": "13:30"
+   "end": "13:30",
+   "url": "https://reserva.be/tathaikitchen/reserve?mode=event&evt_no=76eJwzNTMxNrMEAARgAUI&evt_sub_no=16eJwzBAAAMgAy&evt_date=2027-02-03&num=1"
   },
   {
    "lesson": "296003",
    "date": "2027-02-04",
    "start": "10:00",
-   "end": "13:30"
+   "end": "13:30",
+   "url": "https://reserva.be/tathaikitchen/reserve?mode=event&evt_no=76eJwzNTMxNrMEAARgAUI&evt_sub_no=4ceJwzAgAAMwAz&evt_date=2027-02-04&num=1"
   },
   {
    "lesson": "296003",
    "date": "2027-02-05",
    "start": "10:00",
-   "end": "13:30"
+   "end": "13:30",
+   "url": "https://reserva.be/tathaikitchen/reserve?mode=event&evt_no=76eJwzNTMxNrMEAARgAUI&evt_sub_no=ceeJwzBgAANAA0&evt_date=2027-02-05&num=1"
   },
   {
    "lesson": "292843",
    "date": "2027-02-06",
    "start": "10:00",
-   "end": "13:30"
+   "end": "13:30",
+   "url": "https://reserva.be/tathaikitchen/reserve?mode=event&evt_no=6deJwzNTMxNrMAAARfAUE&evt_sub_no=ceeJwzBgAANAA0&evt_date=2027-02-06&num=1"
   },
   {
    "lesson": "337277",
    "date": "2027-02-07",
    "start": "10:00",
-   "end": "13:30"
+   "end": "13:30",
+   "url": "https://reserva.be/tathaikitchen/reserve?mode=event&evt_no=55eJwzNTMxNjMFAARcAT4&evt_sub_no=e3eJwzBwAAOAA4&evt_date=2027-02-07&num=1"
   },
   {
    "lesson": "287934",
    "date": "2027-02-09",
    "start": "10:00",
-   "end": "13:30"
+   "end": "13:30",
+   "url": "https://reserva.be/tathaikitchen/reserve?mode=event&evt_no=98eJwzNTMxNjcAAARZATo&evt_sub_no=4ceJwzAgAAMwAz&evt_date=2027-02-09&num=1"
   },
   {
    "lesson": "287934",
    "date": "2027-02-10",
    "start": "10:00",
-   "end": "13:30"
+   "end": "13:30",
+   "url": "https://reserva.be/tathaikitchen/reserve?mode=event&evt_no=98eJwzNTMxNjcAAARZATo&evt_sub_no=16eJwzBAAAMgAy&evt_date=2027-02-10&num=1"
   },
   {
    "lesson": "308228",
    "date": "2027-02-12",
    "start": "10:00",
-   "end": "13:30"
+   "end": "13:30",
+   "url": "https://reserva.be/tathaikitchen/reserve?mode=event&evt_no=67eJwzNTMxNjMHAAReAUA&evt_sub_no=16eJwzBAAAMgAy&evt_date=2027-02-12&num=1"
   },
   {
    "lesson": "287930",
    "date": "2027-02-16",
    "start": "10:00",
-   "end": "13:30"
+   "end": "13:30",
+   "url": "https://reserva.be/tathaikitchen/reserve?mode=event&evt_no=58eJwzNTMxNjMDAARdAT8&evt_sub_no=16eJwzBAAAMgAy&evt_date=2027-02-16&num=1"
   },
   {
    "lesson": "308228",
    "date": "2027-02-17",
    "start": "10:00",
-   "end": "13:30"
+   "end": "13:30",
+   "url": "https://reserva.be/tathaikitchen/reserve?mode=event&evt_no=67eJwzNTMxNjMHAAReAUA&evt_sub_no=4ceJwzAgAAMwAz&evt_date=2027-02-17&num=1"
   },
   {
    "lesson": "321451",
    "date": "2027-02-18",
    "start": "10:00",
-   "end": "13:30"
+   "end": "13:30",
+   "url": "https://reserva.be/tathaikitchen/reserve?mode=event&evt_no=a7eJwzNTMxNjcEAARaATs&evt_sub_no=16eJwzBAAAMgAy&evt_date=2027-02-18&num=1"
   },
   {
    "lesson": "326463",
    "date": "2027-02-24",
    "start": "10:00",
-   "end": "13:30"
+   "end": "13:30",
+   "url": "https://reserva.be/tathaikitchen/reserve?mode=event&evt_no=aaeJwzNTMxNjcCAARbATw&evt_sub_no=4ceJwzAgAAMwAz&evt_date=2027-02-24&num=1"
   },
   {
    "lesson": "336291",
    "date": "2027-02-28",
    "start": "10:00",
-   "end": "13:30"
+   "end": "13:30",
+   "url": "https://reserva.be/tathaikitchen/reserve?mode=event&evt_no=68eJwzNTMxNjcGAARcAT0&evt_sub_no=4ceJwzAgAAMwAz&evt_date=2027-02-28&num=1"
   }
  ]
 }
